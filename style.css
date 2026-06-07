@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    background-color: #182042;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+}
+
+h3 {
+    color: white;
+    text-align: center;
+}
+
+#counter {
+    text-align: center;
+    background-color: black;
+    color: darkred;
+}
+
+#counter1 {
+    text-align: center;
+    background-color: black;
+    color: darkred;
+}
+
+button {
+    background-color: #182042;
+    color: white;
+    border: 1px solid white ;
+    padding: 7px;
+    border-radius: 2px;
+}
+
+#reset {
+    background-color: #182042;
+    color: white;
+    width: 100px;
+    margin-top: 40px;
+    margin-left: auto;
+    margin-right: auto;
+}
